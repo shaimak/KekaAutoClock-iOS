@@ -7,35 +7,95 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1D33EB224C1BB05E7E378F36 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6064C00478FB58EF08F47DF6 /* Prefs.swift */; };
+		099E449E8CA5E23381CF7425 /* Jwt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87EC13A53738424D47BC3D57 /* Jwt.swift */; };
+		2B3B42A629D4B31B08DE05AF /* KekaWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5284529E07E38D1B325906E /* KekaWidget.swift */; };
 		55D3DAD41286FAA54385F841 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27829430C0E333E4B9F9F639 /* AppDelegate.swift */; };
+		6F93423CC0220B7E88948AD8 /* WorkdayRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212F7987F3D56416BA8DA576 /* WorkdayRules.swift */; };
+		75F9AB29E6656DC8C0A4E24B /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585D92CDEA4D4E497863B1B4 /* Prefs.swift */; };
+		80BF3B13C6CD555AEAEB43D2 /* Jwt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87EC13A53738424D47BC3D57 /* Jwt.swift */; };
 		885E47345AD284DDA4C6FCE6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */; };
+		8CB1168BCAD57899035A6947 /* KekaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB15FEB2BBE2828FC933BEA /* KekaClient.swift */; };
+		9AA7DC3FFD1A2FA5005A2DDC /* KekaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DB15FEB2BBE2828FC933BEA /* KekaClient.swift */; };
 		9F597F876BAFEA80AC76BF41 /* KekaAutoClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */; };
 		A05EFF35B0F220E5C6DEB64D /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D68B03E14E300C923DF1AA /* Notifications.swift */; };
-		AE90C010BDC216B1E0521FB3 /* KekaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B22C4DC9F106273A420B97 /* KekaClient.swift */; };
+		B46F3D85A2F5D8E0C7D1644B /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585D92CDEA4D4E497863B1B4 /* Prefs.swift */; };
 		B5890B23224151675B909965 /* Scheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 769D5315B1DAFCDDEC456898 /* Scheduler.swift */; };
+		D5086FDC2A99F38D0901A816 /* WorkdayRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 212F7987F3D56416BA8DA576 /* WorkdayRules.swift */; };
 		D934650EC4B46A33D1A37C56 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EEE5642AA3C6646E510BAB6 /* LoginView.swift */; };
-		EA27DE3CCF3FB0606435C0C3 /* Jwt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */; };
+		FC28B6506C6363B58FDF0834 /* KekaAutoClockWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 35D1FE9D64064E8B5EAB44C3 /* KekaAutoClockWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4FC9894805C23A676DE1BDE2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7824D946EE7D6795C357727D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A771C921E77D6E106B74F1F6;
+			remoteInfo = KekaAutoClockWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		53C1921275CA9FA3DAF35CB8 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FC28B6506C6363B58FDF0834 /* KekaAutoClockWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		1EEE5642AA3C6646E510BAB6 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		212F7987F3D56416BA8DA576 /* WorkdayRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkdayRules.swift; sourceTree = "<group>"; };
 		27829430C0E333E4B9F9F639 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KekaAutoClock.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jwt.swift; sourceTree = "<group>"; };
+		2DB15FEB2BBE2828FC933BEA /* KekaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaClient.swift; sourceTree = "<group>"; };
+		35D1FE9D64064E8B5EAB44C3 /* KekaAutoClockWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = KekaAutoClockWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F20520CF0067B5786BD03F0 /* KekaWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KekaWidget.entitlements; sourceTree = "<group>"; };
 		45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		6064C00478FB58EF08F47DF6 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
-		60B22C4DC9F106273A420B97 /* KekaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaClient.swift; sourceTree = "<group>"; };
+		4ADFA161CB37847359FE196C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		585D92CDEA4D4E497863B1B4 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
 		769D5315B1DAFCDDEC456898 /* Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scheduler.swift; sourceTree = "<group>"; };
+		87EC13A53738424D47BC3D57 /* Jwt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jwt.swift; sourceTree = "<group>"; };
+		891C57552AF764510F633A6C /* KekaAutoClock.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = KekaAutoClock.entitlements; sourceTree = "<group>"; };
+		A5284529E07E38D1B325906E /* KekaWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaWidget.swift; sourceTree = "<group>"; };
 		C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaAutoClockApp.swift; sourceTree = "<group>"; };
 		E9D68B03E14E300C923DF1AA /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		33A75AE478E803912A0843BE /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				4ADFA161CB37847359FE196C /* Info.plist */,
+				3F20520CF0067B5786BD03F0 /* KekaWidget.entitlements */,
+				A5284529E07E38D1B325906E /* KekaWidget.swift */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		5F0E104F7CD3357DF8674B9A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				87EC13A53738424D47BC3D57 /* Jwt.swift */,
+				2DB15FEB2BBE2828FC933BEA /* KekaClient.swift */,
+				585D92CDEA4D4E497863B1B4 /* Prefs.swift */,
+				212F7987F3D56416BA8DA576 /* WorkdayRules.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
 		96DB3324C3353B53F77F546D = {
 			isa = PBXGroup;
 			children = (
+				5F0E104F7CD3357DF8674B9A /* Shared */,
 				E1DEF2A1CDB681A812FD65C3 /* Sources */,
+				33A75AE478E803912A0843BE /* Widget */,
 				F6A136DCB45CA27EDCF77181 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -45,12 +105,10 @@
 			children = (
 				27829430C0E333E4B9F9F639 /* AppDelegate.swift */,
 				45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */,
-				2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */,
+				891C57552AF764510F633A6C /* KekaAutoClock.entitlements */,
 				C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */,
-				60B22C4DC9F106273A420B97 /* KekaClient.swift */,
 				1EEE5642AA3C6646E510BAB6 /* LoginView.swift */,
 				E9D68B03E14E300C923DF1AA /* Notifications.swift */,
-				6064C00478FB58EF08F47DF6 /* Prefs.swift */,
 				769D5315B1DAFCDDEC456898 /* Scheduler.swift */,
 			);
 			path = Sources;
@@ -60,6 +118,7 @@
 			isa = PBXGroup;
 			children = (
 				27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */,
+				35D1FE9D64064E8B5EAB44C3 /* KekaAutoClockWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -72,10 +131,12 @@
 			buildConfigurationList = 0554FB2852966F2B36EA43D0 /* Build configuration list for PBXNativeTarget "KekaAutoClock" */;
 			buildPhases = (
 				B1E237A8C9E1461991F5FE31 /* Sources */,
+				53C1921275CA9FA3DAF35CB8 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				7F96D8957F1CA927823B164A /* PBXTargetDependency */,
 			);
 			name = KekaAutoClock;
 			packageProductDependencies = (
@@ -83,6 +144,23 @@
 			productName = KekaAutoClock;
 			productReference = 27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A771C921E77D6E106B74F1F6 /* KekaAutoClockWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CC9E0501E7BE82E3AB7D77B /* Build configuration list for PBXNativeTarget "KekaAutoClockWidget" */;
+			buildPhases = (
+				B318BE44999500355C01AFF2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KekaAutoClockWidget;
+			packageProductDependencies = (
+			);
+			productName = KekaAutoClockWidget;
+			productReference = 35D1FE9D64064E8B5EAB44C3 /* KekaAutoClockWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -94,6 +172,9 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					8754E8AFCB56B58285D55C75 = {
+						ProvisioningStyle = Automatic;
+					};
+					A771C921E77D6E106B74F1F6 = {
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -113,6 +194,7 @@
 			projectRoot = "";
 			targets = (
 				8754E8AFCB56B58285D55C75 /* KekaAutoClock */,
+				A771C921E77D6E106B74F1F6 /* KekaAutoClockWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -124,26 +206,46 @@
 			files = (
 				55D3DAD41286FAA54385F841 /* AppDelegate.swift in Sources */,
 				885E47345AD284DDA4C6FCE6 /* ContentView.swift in Sources */,
-				EA27DE3CCF3FB0606435C0C3 /* Jwt.swift in Sources */,
+				099E449E8CA5E23381CF7425 /* Jwt.swift in Sources */,
 				9F597F876BAFEA80AC76BF41 /* KekaAutoClockApp.swift in Sources */,
-				AE90C010BDC216B1E0521FB3 /* KekaClient.swift in Sources */,
+				8CB1168BCAD57899035A6947 /* KekaClient.swift in Sources */,
 				D934650EC4B46A33D1A37C56 /* LoginView.swift in Sources */,
 				A05EFF35B0F220E5C6DEB64D /* Notifications.swift in Sources */,
-				1D33EB224C1BB05E7E378F36 /* Prefs.swift in Sources */,
+				75F9AB29E6656DC8C0A4E24B /* Prefs.swift in Sources */,
 				B5890B23224151675B909965 /* Scheduler.swift in Sources */,
+				6F93423CC0220B7E88948AD8 /* WorkdayRules.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B318BE44999500355C01AFF2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80BF3B13C6CD555AEAEB43D2 /* Jwt.swift in Sources */,
+				9AA7DC3FFD1A2FA5005A2DDC /* KekaClient.swift in Sources */,
+				2B3B42A629D4B31B08DE05AF /* KekaWidget.swift in Sources */,
+				B46F3D85A2F5D8E0C7D1644B /* Prefs.swift in Sources */,
+				D5086FDC2A99F38D0901A816 /* WorkdayRules.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7F96D8957F1CA927823B164A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A771C921E77D6E106B74F1F6 /* KekaAutoClockWidget */;
+			targetProxy = 4FC9894805C23A676DE1BDE2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		4DE776B7D15E43FEBC1FB155 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/KekaAutoClock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Keka Auto Clock";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -152,11 +254,9 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -164,9 +264,8 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/KekaAutoClock.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Keka Auto Clock";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -175,11 +274,9 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock;
 				SDKROOT = iphoneos;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -216,7 +313,9 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -229,6 +328,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -236,6 +336,27 @@
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CD83C338284A069F24A8C6AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/KekaWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock.widget;
+				PRODUCT_NAME = KekaAutoClockWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -272,7 +393,9 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -291,6 +414,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -299,6 +423,27 @@
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FBEDA6110285ABFA0BFD7641 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/KekaWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock.widget;
+				PRODUCT_NAME = KekaAutoClockWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -310,6 +455,15 @@
 			buildConfigurations = (
 				4DE776B7D15E43FEBC1FB155 /* Debug */,
 				719EF35BDC7E7D0E4B0AD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2CC9E0501E7BE82E3AB7D77B /* Build configuration list for PBXNativeTarget "KekaAutoClockWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FBEDA6110285ABFA0BFD7641 /* Debug */,
+				CD83C338284A069F24A8C6AF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

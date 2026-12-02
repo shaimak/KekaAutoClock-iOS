@@ -4,21 +4,42 @@ options:
   deploymentTarget:
     iOS: "16.0"
   createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
 targets:
   KekaAutoClock:
     type: application
     platform: iOS
     sources:
       - path: Sources
+      - path: Shared
+    dependencies:
+      - target: KekaAutoClockWidget
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.halfmoonlabs.kekaautoclock
-        MARKETING_VERSION: "0.1"
-        CURRENT_PROJECT_VERSION: "1"
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: Keka Auto Clock
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
-        TARGETED_DEVICE_FAMILY: "1"
-        SWIFT_VERSION: "5.0"
-        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_ENTITLEMENTS: Sources/KekaAutoClock.entitlements
+  KekaAutoClockWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widget
+      - path: Shared
+    settings:
+      base:
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        PRODUCT_BUNDLE_IDENTIFIER: com.halfmoonlabs.kekaautoclock.widget
+        PRODUCT_NAME: KekaAutoClockWidget
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Widget/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Widget/KekaWidget.entitlements
+        SKIP_INSTALL: YES

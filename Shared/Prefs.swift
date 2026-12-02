@@ -3,7 +3,10 @@ import Foundation
 /// All settings, tokens and small state, backed by UserDefaults.
 final class Prefs {
     static let shared = Prefs()
-    private let d = UserDefaults.standard
+
+    /// App Group so the widget extension reads the same session and settings as the app.
+    static let appGroup = "group.com.halfmoonlabs.kekaautoclock"
+    private let d = UserDefaults(suiteName: Prefs.appGroup) ?? .standard
 
     private func str(_ key: String, _ fallback: String) -> String { d.string(forKey: key) ?? fallback }
     private func boolDefault(_ key: String, _ fallback: Bool) -> Bool {
