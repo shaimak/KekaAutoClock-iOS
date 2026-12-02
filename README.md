@@ -8,6 +8,15 @@ iOS does not let an app run a silent task at an exact time the way Android does.
 
 If you want fully hands-off clocking on iOS, that needs a small server sending a push at the right time. This app keeps it simple and server-free.
 
+## Home-screen widget
+
+Add the **Keka Clock** widget (small or medium) to your home screen. It shows your current status and a single button:
+
+- Clocked out → a **Clock in** button. Clocked in → a **Clock out** button. One tap punches on Keka right from the widget, without opening the app (iOS 17+).
+- On a day the app skips — a weekend (when "Weekdays only" is on) or your skip date — it shows the reason and no button.
+
+The widget reads your signed-in session through an App Group shared with the app, so you sign in once in the app and the widget just works.
+
 ## How it works
 
 - You sign in once through Keka's own login page (OTP and all). The app reads the tokens the page stores and keeps them on the phone, along with your Keka address, so it works for any `*.keka.com` tenant.
@@ -17,8 +26,10 @@ If you want fully hands-off clocking on iOS, that needs a small server sending a
 ## Build and install (needs a Mac with Xcode)
 
 1. Open `KekaAutoClock.xcodeproj` in Xcode. (The project is generated with [XcodeGen](https://github.com/yonaskolb/XcodeGen) from `project.yml`; run `xcodegen generate` if you change the file list.)
-2. Select your team under Signing and Capabilities, and set your own bundle identifier if needed.
+2. Select your team under Signing & Capabilities for **both** targets — the app (`KekaAutoClock`) and the widget (`KekaAutoClockWidget`). With "Automatically manage signing" on, Xcode registers the bundle IDs and the shared **App Group** (`group.com.halfmoonlabs.kekaautoclock`) for you.
 3. Build and run on a device or simulator.
+
+> The App Group lets the widget read the session the app captured. It's already declared in both targets' entitlements; you only need to pick your team.
 
 ### Sharing with friends (TestFlight)
 
@@ -35,7 +46,7 @@ The app collects nothing and sends nothing anywhere except Keka's own pages. You
 
 ## Status
 
-This was written without a full Xcode on the authoring machine, so it has not been compiled or run yet. Expect to fix small build issues on first open. The approach mirrors the working Android app.
+Verified compiling for the iOS Simulator on GitHub Actions (Xcode 16.4) — both the app and the widget extension build clean. It has not yet been run on a device; that happens when it's signed and sent to TestFlight. The approach mirrors the working Android app.
 
 ## License
 
