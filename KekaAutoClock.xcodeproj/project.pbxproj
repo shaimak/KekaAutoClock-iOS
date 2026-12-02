@@ -1,0 +1,329 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D33EB224C1BB05E7E378F36 /* Prefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6064C00478FB58EF08F47DF6 /* Prefs.swift */; };
+		55D3DAD41286FAA54385F841 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27829430C0E333E4B9F9F639 /* AppDelegate.swift */; };
+		885E47345AD284DDA4C6FCE6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */; };
+		9F597F876BAFEA80AC76BF41 /* KekaAutoClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */; };
+		A05EFF35B0F220E5C6DEB64D /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D68B03E14E300C923DF1AA /* Notifications.swift */; };
+		AE90C010BDC216B1E0521FB3 /* KekaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B22C4DC9F106273A420B97 /* KekaClient.swift */; };
+		B5890B23224151675B909965 /* Scheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 769D5315B1DAFCDDEC456898 /* Scheduler.swift */; };
+		D934650EC4B46A33D1A37C56 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EEE5642AA3C6646E510BAB6 /* LoginView.swift */; };
+		EA27DE3CCF3FB0606435C0C3 /* Jwt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1EEE5642AA3C6646E510BAB6 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		27829430C0E333E4B9F9F639 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KekaAutoClock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jwt.swift; sourceTree = "<group>"; };
+		45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6064C00478FB58EF08F47DF6 /* Prefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prefs.swift; sourceTree = "<group>"; };
+		60B22C4DC9F106273A420B97 /* KekaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaClient.swift; sourceTree = "<group>"; };
+		769D5315B1DAFCDDEC456898 /* Scheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scheduler.swift; sourceTree = "<group>"; };
+		C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KekaAutoClockApp.swift; sourceTree = "<group>"; };
+		E9D68B03E14E300C923DF1AA /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		96DB3324C3353B53F77F546D = {
+			isa = PBXGroup;
+			children = (
+				E1DEF2A1CDB681A812FD65C3 /* Sources */,
+				F6A136DCB45CA27EDCF77181 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E1DEF2A1CDB681A812FD65C3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				27829430C0E333E4B9F9F639 /* AppDelegate.swift */,
+				45BBCA58BC3E62C0AB0DB510 /* ContentView.swift */,
+				2901BBF0F0FEFA31EB8BBCDE /* Jwt.swift */,
+				C83AF99BB80E29EA18A0E752 /* KekaAutoClockApp.swift */,
+				60B22C4DC9F106273A420B97 /* KekaClient.swift */,
+				1EEE5642AA3C6646E510BAB6 /* LoginView.swift */,
+				E9D68B03E14E300C923DF1AA /* Notifications.swift */,
+				6064C00478FB58EF08F47DF6 /* Prefs.swift */,
+				769D5315B1DAFCDDEC456898 /* Scheduler.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F6A136DCB45CA27EDCF77181 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8754E8AFCB56B58285D55C75 /* KekaAutoClock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0554FB2852966F2B36EA43D0 /* Build configuration list for PBXNativeTarget "KekaAutoClock" */;
+			buildPhases = (
+				B1E237A8C9E1461991F5FE31 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KekaAutoClock;
+			packageProductDependencies = (
+			);
+			productName = KekaAutoClock;
+			productReference = 27C691A3DD90ED719B72FD95 /* KekaAutoClock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7824D946EE7D6795C357727D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					8754E8AFCB56B58285D55C75 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B96617E6E6E6DA50BD486D27 /* Build configuration list for PBXProject "KekaAutoClock" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 96DB3324C3353B53F77F546D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F6A136DCB45CA27EDCF77181 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8754E8AFCB56B58285D55C75 /* KekaAutoClock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B1E237A8C9E1461991F5FE31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55D3DAD41286FAA54385F841 /* AppDelegate.swift in Sources */,
+				885E47345AD284DDA4C6FCE6 /* ContentView.swift in Sources */,
+				EA27DE3CCF3FB0606435C0C3 /* Jwt.swift in Sources */,
+				9F597F876BAFEA80AC76BF41 /* KekaAutoClockApp.swift in Sources */,
+				AE90C010BDC216B1E0521FB3 /* KekaClient.swift in Sources */,
+				D934650EC4B46A33D1A37C56 /* LoginView.swift in Sources */,
+				A05EFF35B0F220E5C6DEB64D /* Notifications.swift in Sources */,
+				1D33EB224C1BB05E7E378F36 /* Prefs.swift in Sources */,
+				B5890B23224151675B909965 /* Scheduler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4DE776B7D15E43FEBC1FB155 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keka Auto Clock";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		719EF35BDC7E7D0E4B0AD3C7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Keka Auto Clock";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.halfmoonlabs.kekaautoclock;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B56AAA935DD3F8995A5F61E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D12B38DE60C0601C41D72815 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0554FB2852966F2B36EA43D0 /* Build configuration list for PBXNativeTarget "KekaAutoClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4DE776B7D15E43FEBC1FB155 /* Debug */,
+				719EF35BDC7E7D0E4B0AD3C7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B96617E6E6E6DA50BD486D27 /* Build configuration list for PBXProject "KekaAutoClock" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D12B38DE60C0601C41D72815 /* Debug */,
+				B56AAA935DD3F8995A5F61E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7824D946EE7D6795C357727D /* Project object */;
+}

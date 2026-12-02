@@ -1,0 +1,13 @@
+# Xcode / Swift
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+.DS_Store
+*.ipa
+*.dSYM.zip
+*.hmap
+*.moved-aside
+
+# MIT license holder: shaimak (personal)
